@@ -12,6 +12,7 @@ tags:
   - Hash Set
 published: true
 lang: zh
+translationKey: leetcode-3sum
 ---
 
 ## 題目解析:

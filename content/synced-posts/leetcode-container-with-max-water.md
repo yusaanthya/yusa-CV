@@ -11,6 +11,7 @@ tags:
   - Two Pointers
 published: true
 lang: zh
+translationKey: leetcode-container-with-max-water
 ---
 
 雖然是 Day 1，不過其實在這之前我已經陸續刷了幾題不同 topic 的題目，只是今天才剛好想到應該來記錄一下解題思路，所以我們的第一題就是從 array topic medium 的 Container with Max Water 開始啦！
