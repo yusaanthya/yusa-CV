@@ -8,6 +8,7 @@ tags:
   - SDET
 published: true
 lang: zh
+translationKey: sign-key-disassemble
 ---
 
 ## Sign Key
