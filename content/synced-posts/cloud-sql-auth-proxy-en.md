@@ -4,7 +4,7 @@ title: Cloud SQL Auth Proxy Notes
 description: >-
   Notes on how the GCP Cloud SQL Auth Proxy works, and how it differs from AWS
   RDS in connection methods and design philosophy.
-date: '2026-12-24'
+date: '2026-12-23'
 tags:
   - GCP
   - Cloud SQL
