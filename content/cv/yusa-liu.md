@@ -6,13 +6,13 @@ Taiwan / Global Remote | [LinkedIn](https://www.linkedin.com/in/yusa-liu-7847491
 
 ## Summary
 
-Go (Golang) backend engineer who leads cross-functional delivery and security remediation in fintech, and served as primary backend engineer for an avatar service in a 100+ microservice ecosystem. Builds REST APIs and event-driven integrations with test-driven development (TDD).
+Go (Golang) backend engineer who led cross-functional delivery and security remediation in fintech, and served as primary backend engineer for an avatar service in a 100+ microservice ecosystem. Builds REST APIs and event-driven integrations with test-driven development (TDD).
 
 ## Experience
 
 ### Backend Software Engineer - ZONE WALLET
 
-Mar 2026 - Present | Taipei / Remote
+Mar 2026 - Dec 2026 | Taipei / Remote
 
 - Led a backend vulnerability-remediation workstream across a 7-person backend, operations, and QA team, triaging source-scan findings into prioritized tickets with assignments and acceptance criteria; high-priority tickets passed QA ahead of the policy deadline, and the team implemented the remaining changes **2 sprints ahead of plan**.
 - Led backend delivery of the manual-review stage for OTC service applications. Mapped system dependencies to **identify missing event infrastructure**, re-scoped delivery with product, built the Go list API and user-domain outbox/subscriber on the existing relay framework, and delegated the review API through published API contracts to enable parallel development.
