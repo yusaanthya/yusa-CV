@@ -1,5 +1,7 @@
 {
   "slugs": [
+    "cloud-sql-auth-proxy-en",
+    "cloud-sql-auth-proxy-zh",
     "harness-preface-en",
     "harness-preface-zh",
     "leetcode-3sum",
