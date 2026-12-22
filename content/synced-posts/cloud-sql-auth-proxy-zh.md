@@ -2,7 +2,7 @@
 slug: cloud-sql-auth-proxy-zh
 title: Cloud SQL Auth Proxy 筆記
 description: 記錄 GCP Cloud SQL Auth Proxy 的運作原理，以及它與 AWS RDS 連線方式和設計哲學的差異。
-date: '2026-12-24'
+date: '2026-12-23'
 tags:
   - GCP
   - Cloud SQL
