@@ -57,13 +57,15 @@ export function ProjectPanel({ project }: ProjectPanelProps) {
                         <p className="mt-6 leading-relaxed text-ink">{project.summary}</p>
                         <TagList tags={project.tags} className="mt-5 [&>li]:border-ink/40 [&>li]:text-ink" />
 
-                        <ScrollLag className="mt-8">
-                            <a href={project.url} target="_blank" rel="noopener noreferrer" className="btn-rollover">
-                                Visit {project.linkLabel}
-                                <ArrowUpRight aria-hidden className="h-4 w-4" />
-                                <span className="sr-only">(opens in a new tab)</span>
-                            </a>
-                        </ScrollLag>
+                        {project.link && (
+                            <ScrollLag className="mt-8">
+                                <a href={project.link.url} target="_blank" rel="noopener noreferrer" className="btn-rollover">
+                                    Visit {project.link.label}
+                                    <ArrowUpRight aria-hidden className="h-4 w-4" />
+                                    <span className="sr-only">(opens in a new tab)</span>
+                                </a>
+                            </ScrollLag>
+                        )}
                     </div>
                 </ScrollLag>
             </Container>

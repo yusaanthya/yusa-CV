@@ -6,10 +6,10 @@ export interface Project {
     title: string;
     summary: string;
     tags: string[];
-    url: string;
-    linkLabel: string;
+    // Optional link; panels without one show no button.
+    link?: { url: string; label: string };
     image: string;
-    // Keeps the product's key subject in view when the panel crops the image.
+    // Keeps the image's key area in view when the panel crops the image.
     imagePosition: string;
 }
 
@@ -18,14 +18,12 @@ export const PROJECTS: Project[] = [
     {
         slug: "zone-wallet",
         org: "ZONE WALLET",
-        title: "Backend engineering & delivery",
+        title: "Security remediation & backend delivery",
         summary:
             "Backend engineering for a crypto exchange and wallet. I led a security-remediation workstream across a 7-person team; high-priority tickets passed QA ahead of the policy deadline, and the team implemented the remaining changes 2 sprints ahead of plan. I also built a reusable Go/Pub/Sub reminder pipeline supporting 2 production campaigns with cancellation-aware rate limiting and idempotent send checks.",
         tags: ["Go", "GCP Pub/Sub", "PostgreSQL", "Backend Security"],
-        url: "https://www.zonewallet.io/",
-        linkLabel: "zonewallet.io",
-        image: assetPath("/images/projects/zone-wallet.webp"),
-        imagePosition: "100% center",
+        image: assetPath("/images/projects/violet-facets.webp"),
+        imagePosition: "30% center",
     },
     {
         slug: "viverse-closet",
@@ -34,8 +32,10 @@ export const PROJECTS: Project[] = [
         summary:
             "An avatar wardrobe for HTC VIVERSE, launched publicly as the VIVERSE Avatar Outfit Creator in September 2024. I designed the backend domain model for this new feature and synchronized avatar state with an external vendor’s backend. Our team shipped the Closet 2.0 beta in 8 months against an original 2-year plan.",
         tags: ["Go / Gin", "MySQL", "AWS SQS", "OpenAPI"],
-        url: "https://news.viverse.com/post/create-unique-outfits-for-your-avatar-with-the-viverse-avatar-outfit-creator",
-        linkLabel: "news.viverse.com",
+        link: {
+            url: "https://news.viverse.com/post/create-unique-outfits-for-your-avatar-with-the-viverse-avatar-outfit-creator",
+            label: "news.viverse.com",
+        },
         image: assetPath("/images/projects/viverse-closet.webp"),
         imagePosition: "center",
     },
