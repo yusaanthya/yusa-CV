@@ -62,10 +62,13 @@ Projects (`/#projects`, replacing the missing `/portfolio` page): full-bleed
 panels with the key art as background and the copy shown directly, without a
 card or dates. A page-coloured linear wash at 45° (solid to 36%, 80% at 48%,
 clear at 70%) keeps the copy on a clean ground in the bottom left and blends
-the art into the site; on phones it rises from below the art. Zone Wallet's art
-is cropped from the right (`100% center`) so its own headline lettering stays
-out from behind the title. Measured: 0% of sampled pixels behind the copy under
-4.5:1 in light mode, ≤7% (title edges) in dark.
+the art into the site; on phones it rises from below the art. ZONE WALLET uses
+abstract art and no link because the platform has closed; the art is
+[an Unsplash photo by A Chosen Soul](https://unsplash.com/photos/abstract-geometric-shapes-with-purple-and-white-lighting-RieGfcZWGf4)
+(Unsplash License). Its `30% center` crop was the best compromise of five
+measured. At 1440px and 1024px no sampled pixel behind the copy falls below 3:1
+(title) or 4.5:1 (text). Below that the title's end can: 2.5% of pixels at 820px
+in dark mode, and 3% (light) to 12% (dark) at 660px.
 
 Halftone variants were tried and rejected: page-coloured dot screens over the
 art read as a stencil; a sampled-colour tile mosaic and a 45° colour-halftone
@@ -73,7 +76,7 @@ clipping mask both looked right but left small text looking soft wherever dots
 sat behind it. Per the apple-design vibrancy guidance, copy over a changing
 background gets a solid ground; boldness stays with the art.
 
-Key art is the 2000px source at WebP quality 92. Parallax overscan is kept to
+Key art is the 2000px source at WebP quality 92 (ZONE WALLET: 3200px at 88). Parallax overscan is kept to
 12% (±9% travel) because every extra percent enlarges the image and softens it
 on 2x screens; truly sharp full-bleed art on retina needs ~3200px+ sources.
 
