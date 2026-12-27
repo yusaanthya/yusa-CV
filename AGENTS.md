@@ -1,11 +1,5 @@
 # Repository guidance
 
-Before each task, read `~/.claude/CLAUDE.md` in full as the canonical shared
-harness instructions. Resolve `~` to the current user's home directory. If the
-file cannot be read, report that missing instruction source. Keep shared policy
-there rather than duplicating it here. Shared harness rules in that file take
-precedence; the repository rules below are additive.
-
 ## Article ownership and publishing
 
 - `blog-post` is the editable source for new and migrated articles. Make article
