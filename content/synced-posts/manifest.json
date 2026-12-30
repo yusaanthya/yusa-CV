@@ -2,12 +2,17 @@
   "slugs": [
     "cloud-sql-auth-proxy-en",
     "cloud-sql-auth-proxy-zh",
+    "github-ssh-multi-account-en",
+    "github-ssh-multi-account-zh",
     "harness-preface-en",
     "harness-preface-zh",
     "leetcode-3sum",
+    "leetcode-3sum-en",
     "leetcode-container-with-max-water",
+    "leetcode-container-with-max-water-en",
     "modern-cpp-raii-determinism-en",
     "modern-cpp-raii-determinism-zh",
-    "sign-key-disassemble"
+    "sign-key-disassemble",
+    "sign-key-disassemble-en"
   ]
 }
