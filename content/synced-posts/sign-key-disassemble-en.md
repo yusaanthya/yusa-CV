@@ -19,37 +19,38 @@ Sometimes you need to prepare APK test data, and you can use a small tool to han
 2. After installing it, open vim to configure your environment. On macOS, the steps are:
 
     1. Run the command to enter edit mode:
-    ```bash
-    vim ~/.bash_profile
-    # Press I to enter --INSERT-- mode
-    ```
+       ```bash
+       vim ~/.bash_profile
+       # Press I to enter --INSERT-- mode
+       ```
     2. Edit the contents:
 
-    ```bash
-    export JAVA_8_HOME=$(/usr/libexec/java_home -v1.8)
-    alias java8='export JAVA_HOME=$JAVA_8_HOME'
-    # default to java 8
-    java8
-    # When you're done editing, press ESC, then Shift+:, and type :wq (write & quit) to finish
-    ```
+       ```bash
+       export JAVA_8_HOME=$(/usr/libexec/java_home -v1.8)
+       alias java8='export JAVA_HOME=$JAVA_8_HOME'
+       # default to java 8
+       java8
+       # When you're done editing, press ESC, then Shift+:, and type :wq (write & quit) to finish
+       ```
     3. Reload the profile:
-    ```bash
-    source ~/.bash_profile
-    ```
+       ```bash
+       source ~/.bash_profile
+       ```
     4. Once the environment is set up, you're ready to use the [SignApk Tool (signapk.jar)](https://rickbsr.medium.com/%E7%B5%A6%E4%BA%88-android-apk-%E7%B3%BB%E7%B5%B1%E7%B0%BD%E5%90%8D-27b0e157d34d).
 
 3. With the environment ready, here's the workflow for using the SignApk Tool:
 
 - Basically, I first drop the APK file that needs to be re-signed into the tool folder (as shown below).
+
     ![Contents of the SignApk folder: signapk.jar, certificate.pem, key.pk8, README, and the APK to sign](/images/synced-blog/sign-key-disassemble-en/c62c3594275d8fdd7f67a19238b0ff824a06a7c805c557006f8dfa1f65f8135f.png)
 
 - Open the README file in any IDE (VS Code, IntelliJ, Sublime, etc.).
 
     ![The signapk command in the README, with the purpose of each argument marked](/images/synced-blog/sign-key-disassemble-en/f5c85e09c1fa4d2666b61e820e6452c69dec50b2796b2c3c7b207bd046858bc8.png)
-    
+
     In the image above, this means:
-    source_app.apk → the source APK dropped into the folder to be re-signed
-    signed_app.apk → the file name after signing
+    - `source_app.apk` → the source APK dropped into the folder to be re-signed
+    - `signed_app.apk` → the file name after signing
 - Next, open a terminal, cd into the SignApk folder, and run the edited command from the README:
     ```bash
     $ java -jar signapk.jar certificate.pem key.pk8 source_app.apk  signed_app.apk
@@ -94,7 +95,9 @@ Once that's done, open a terminal again and run these commands:
     ~ apktool d -f <the_apk_file_name>
     ```
 3. After unpacking, you can open the APK—now back in repo form—in Android Studio.
+
     ![Project structure after apktool unpacks it: AndroidManifest.xml, smali, res, etc.](/images/synced-blog/sign-key-disassemble-en/4d5d7b078b094b5822b68207c7294d82cf42e12977cc8bfe34529333f72e16f7.png)
+
     Here, the main step is to open AndroidManifest.xml and change what you need to test into matching test data, e.g.:
     ```xml
    <uses-feature android:name="featureName" android:required="false" />
@@ -104,6 +107,7 @@ Once that's done, open a terminal again and run these commands:
     ```bash
     ~ apktool b <the_apk_file_folder_path> -o <the_target_assembled_apk_file_name>
     ```
-    
+
 That's the whole workflow for quickly generating test data!
+
 Note, however, that an APK generated in this unofficial way usually can't run, so it's only suitable when you just want to test whether specific fields can be read or parsed. When packaging an APK for real, you still need to go through the proper build process.
