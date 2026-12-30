@@ -126,11 +126,9 @@ Host ssh.dev.azure.com
  IdentityFile ~/.ssh/id_rsa
 ```
 
-> [!NOTE]
-> The Azure setup above is actually a faulty version (`HostName` should be `ssh.dev.azure.com`); see section 7 for the correct version.
+> **Note:** The Azure setup above is actually a faulty version (`HostName` should be `ssh.dev.azure.com`); see section 7 for the correct version.
 
-> [!NOTE]
-> If the ssh-agent setup gets messed up and you want to reset it, run the following command to clear it, then repeat step 5:
+> **Note:** If the ssh-agent setup gets messed up and you want to reset it, run the following command to clear it, then repeat step 5:
 >
 > ```bash
 > ~ ssh-add -D
@@ -148,8 +146,7 @@ If there are no issues, you can develop as usual!
 
 ### 7. Setting up the Azure DevOps SSH key
 
-> [!NOTE]
-> Updated 2024.06.26
+> **Updated 2024.06.26**
 
 Recently, while updating my Azure DevOps SSH key, I ran into some issues. Since I had already managed my GitHub SSH keys through ssh-agent, I wanted to do the same for Azure DevOps—and walked right into a trap TT
 

@@ -125,11 +125,9 @@ Host ssh.dev.azure.com
  IdentityFile ~/.ssh/id_rsa
 ```
 
-> [!NOTE]
-> 上面的 Azure 設定其實是有問題的版本（`HostName` 應為 `ssh.dev.azure.com`），正確的寫法請見第 7 節。
+> **備註：** 上面的 Azure 設定其實是有問題的版本（`HostName` 應為 `ssh.dev.azure.com`），正確的寫法請見第 7 節。
 
-> [!NOTE]
-> 如果遇到 ssh-agent 內的設定亂掉、想要重置的情況，可以跑以下指令清空設定，再重新執行一次步驟 5：
+> **備註：** 如果遇到 ssh-agent 內的設定亂掉、想要重置的情況，可以跑以下指令清空設定，再重新執行一次步驟 5：
 >
 > ```bash
 > ~ ssh-add -D
@@ -147,8 +145,7 @@ Host ssh.dev.azure.com
 
 ### 7. 關於 Azure DevOps SSH key 設定
 
-> [!NOTE]
-> 2024.06.26 更新
+> **2024.06.26 更新**
 
 最近在更新 Azure DevOps SSH key 的時候遇到了一些問題。因為之前已經處理過用 ssh-agent 管理 GitHub 的 SSH key，這次就想對 Azure DevOps 也照同樣的方式管理，沒想到就踩到了坑 TT
 
