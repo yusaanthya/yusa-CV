@@ -33,12 +33,10 @@ credential change, or live publication beyond the user's request.
   `resume/selection.md`: each story's default bullet in `resume/bullet-bank.md`
   unless that row names an alternative. Never use a private-submission version
   on this public site.
-- Change selection, order, or wording in `career-prep` first, then copy the
-  result into `content/cv/yusa-liu.md`. This repository owns presentation and
+- Change selection, order, or wording in `career-prep` first, then manually
+  copy the approved public wording into `content/cv/yusa-liu.md`.
+  This repository owns presentation and
   the website-only content listed in
   [the design notes](docs/shared/site-redesign.md#cv-content).
 - When a figure quoted on the home page changes, update
   `features/projects/projects.ts` in the same pull request.
-- After changing the bank, the selection, or `content/cv/yusa-liu.md`, run the
-  drift check from `career-prep` (`npm --prefix resume/cv run check:website`).
-  Its `resume/cv/README.md` says what the check covers.
